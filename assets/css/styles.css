@@ -32,7 +32,7 @@
     --h2-font-size: 1.25rem;
     --h3-font-size: 1.125rem;
     --normal-font-size: .938rem;
-    --small-font-size: .813rem;
+    --small-font-size: .913rem;
     --smaller-font-size: .75rem;
 
     /*========== Font weight ==========*/
@@ -85,7 +85,7 @@ body.dark-theme{
 /*========== Button Dark/Light ==========*/
 .nav__btns{
     display: flex;
-    align-items: center; 
+    align-items: center;  
 }
 
 .change-theme{
@@ -182,6 +182,14 @@ img{
 .nav_logo{
     font-size: -1rem;
 }
+.nav__img{
+    padding-top: 10px;
+    cursor: pointer;
+}
+.nav__img:hover{
+    box-shadow: 10px 10px 30px black;
+    background: transparent;
+}
 
 .nav__logo,
 .nav__toggle{
@@ -225,7 +233,7 @@ img{
     display:flex;
     flex-direction: column;
     align-items: center;
-    font-size: var(--small-font-size);
+    font-size: var(--h3-font-size);
     color: var(--title-color);
     font-weight: var(--font-medium);
 }
@@ -235,7 +243,7 @@ img{
 }
 
 .nav__icon{
-    font-size: 1.2rem;
+    font-size: 1.0rem;
 }
 
 .nav__close{
