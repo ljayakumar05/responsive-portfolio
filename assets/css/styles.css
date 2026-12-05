@@ -185,10 +185,11 @@ img{
 .nav__img{
     padding-top: 10px;
     cursor: pointer;
+    background: transparent;
+    transition: all 0.3s ease;
 }
 .nav__img:hover{
-    box-shadow: 10px 10px 30px black;
-    background: transparent;
+    filter: drop-shadow(0 0 10px rgba(71, 87, 230, 0.7));
 }
 
 .nav__logo,
@@ -306,7 +307,8 @@ img{
 }
 
 .home__blob-img{
-    width: 170px;
+    width: 190px;
+    height: 270px;
 }
  
 .home__data{
@@ -326,6 +328,8 @@ img{
 
 .home__description{
     margin-bottom: var(--mb-2);
+    margin-top: 20px;
+    font-size: 1.1rem;
 }
 
 .home__scroll{
@@ -1153,7 +1157,7 @@ img{
         row-gap: 5rem;
     }
     .home__content{
-        padding-top: 5.5rem;
+        padding-top: 4.5rem;
         column-gap: 2rem;
     }
     .home__blob{
