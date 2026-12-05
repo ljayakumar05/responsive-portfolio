@@ -144,7 +144,7 @@ img{
 
 .section__subtitle{
     display: block;
-    font-size: var(--small-font-size);
+    font-size: 24px;
     margin-bottom: var(--mb-3);
 }
 
@@ -491,7 +491,7 @@ img{
 }
 
 .skills__subtitle{
-    font-size: var(--small-font-size);
+    font-size: 18px;
     color: var(--text-color-light);
 }
 
