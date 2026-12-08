@@ -194,6 +194,23 @@ img{
     filter: drop-shadow(0 0 10px rgba(71, 87, 230, 0.7));
 }
 
+/* Logos for light and dark mode: */
+.logo-light {
+    display: block;
+}
+
+.logo-dark {
+    display: none;
+}
+
+body.dark-theme .logo-light {
+    display: none;
+}
+
+body.dark-theme .logo-dark {
+    display: block;
+}
+
 .nav__logo,
 .nav__toggle{
     color: var(--title-color);
