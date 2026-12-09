@@ -10,7 +10,7 @@ if(navToggle){
         navMenu.classList.add('show-menu')
     })
 }
-
+ 
 /*===== MENU HIDDEN =====*/
 /* Validate if constant exists */
 if(navClose){
@@ -192,3 +192,48 @@ themeButton.addEventListener('click', () => {
     localStorage.setItem('selected-theme', getCurrentTheme())
     localStorage.setItem('selected-icon', getCurrentIcon())
 })
+
+
+// Contact Form Validation
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function (event) {
+
+    // Prevent page refresh
+    event.preventDefault();
+
+    // Get input values
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const subject = document.getElementById("subject").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    // Check empty inputs
+    if (!name || !email || !subject || !message) {
+        Swal.fire({
+            icon: "warning",
+            title: "Oops!",
+            text: "Please fill in all the fields.",
+            confirmButtonText: "OK"
+        }); 
+
+        return;
+    }
+
+    // Success Popup (Temporary Demo)
+    Swal.fire({
+    icon: "success",
+    title: "Message Sent Successfully!",
+    text: "Thank you for contacting me.",
+    showConfirmButton: false,
+    timer: 5000,
+    timerProgressBar: true,
+    customClass: {
+        popup: "contact-popup"
+    }
+});
+
+    // Clear all input fields
+    contactForm.reset();
+
+});

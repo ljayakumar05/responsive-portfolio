@@ -966,7 +966,7 @@ body.dark-theme .logo-dark {
 
  .footer__title{
      font-size: var(--h1-font-size);
-     margin-bottom: var(--mb-0-25);
+     margin-bottom: var(--mb-0-25); 
  }
 
  .footer__subtitle{
@@ -1019,6 +1019,7 @@ body.dark-theme .logo-dark {
  .footer__social{
      color: #FFF;
  }
+ 
 /*========== SCROLL UP ==========*/
 .scrollup{
     position: fixed;
@@ -1339,5 +1340,34 @@ body.dark-theme .logo-dark {
     }
     .contact__inputs{
         grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Desktop Popup */
+.contact-popup {
+    width: 400px;
+    max-width: 90%;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* Mobile Popup */
+@media screen and (max-width: 480px) {
+
+    .contact-popup {
+        width: 300px;
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .contact-popup .swal2-title {
+        font-size: 18px;
+    }
+
+    .contact-popup .swal2-html-container {
+        font-size: 14px;
+    }
+
+    .contact-popup .swal2-icon {
+        font-size: 10px;
     }
 }
