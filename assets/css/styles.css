@@ -670,7 +670,7 @@ body.dark-theme .logo-dark {
 
 .qualification__active[data-content]{
     display: block;
-}
+} 
 
 .qualification__button.qualification__active{
     color: var(--first-color);
